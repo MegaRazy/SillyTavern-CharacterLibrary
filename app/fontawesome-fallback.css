@@ -1,15 +1,17 @@
 /* CharacterLibrary — Font Awesome fallback (inlined SVG sprite masks).
    Used only when the host does not serve /css/fontawesome.min.css (e.g. Neconyan).
-   Icons: catline (MIT) — https://github.com/catppuccin/catppuccin-icons */
+   Icons: catline (MIT) — https://github.com/catppuccin/catppuccin-icons
+   NOTE: !important so host icon systems (e.g. Neconyan --neco-icon) can't override. */
 
+.library-root i[class*='fa-']::before,
 i[class*='fa-']::before{
   content:'' !important;
-  display:inline-block;
+  display:inline-block !important;
   width:1em; height:1em;
   flex:0 0 auto;
-  background-color:currentColor;
-  -webkit-mask:var(--cl-fa-icon,none) center/contain no-repeat;
-  mask:var(--cl-fa-icon,none) center/contain no-repeat;
+  background-color:currentColor !important;
+  -webkit-mask:var(--cl-fa-icon,none) center/contain no-repeat !important;
+  mask:var(--cl-fa-icon,none) center/contain no-repeat !important;
 }
 .fa-address-book{--cl-fa-icon:url('icons/sprite.svg#address-book')}
 .fa-address-card{--cl-fa-icon:url('icons/sprite.svg#address-card')}
