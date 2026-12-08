@@ -12,9 +12,11 @@
     <!-- Noto Sans from SillyTavern's bundled webfonts -->
     <link rel="stylesheet" href="/webfonts/NotoSans/stylesheet.css">
     <!-- Font Awesome from SillyTavern's bundled copy (solid + brands faces; the regular face is vendored, its font-face lives in library.css) -->
-    <link rel="stylesheet" href="/css/fontawesome.min.css">
-    <link rel="stylesheet" href="/css/solid.min.css">
-    <link rel="stylesheet" href="/css/brands.min.css">
+    <!-- Font Awesome: host CSS when present (stock SillyTavern/SillyBunny); bundled SVG fallback otherwise (e.g. Neconyan) -->
+    <link rel="stylesheet" href="/css/fontawesome.min.css" onerror="this.remove()">
+    <link rel="stylesheet" href="/css/solid.min.css" onerror="this.remove()">
+    <link rel="stylesheet" href="/css/brands.min.css" onerror="this.remove()">
+    <link rel="stylesheet" href="fontawesome-fallback.css">
     <!-- DOMPurify for HTML sanitization (vendored, works offline) -->
     <script src="vendor/dompurify/purify.min.js?v=1"></script>
     <style id="cl-runtime-tokens"></style>

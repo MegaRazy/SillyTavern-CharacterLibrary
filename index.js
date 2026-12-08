@@ -2,6 +2,20 @@ const EXTENSION_NAME = "Character Library";
 const EXTENSION_DIR = "SillyTavern-CharacterLibrary";
 const CL_SETTINGS_KEY = 'SillyTavernCharacterGallery';
 
+// --- FA fallback for hosts without /css/fontawesome.min.css (e.g. Neconyan) ---
+function ensureFaFallback() {
+    if (document.querySelector('link[href="/css/fontawesome.min.css"]')) return; // host ships FA
+    if (document.getElementById('cl-fa-fallback')) return;
+    const link = document.createElement('link');
+    link.id = 'cl-fa-fallback';
+    link.rel = 'stylesheet';
+    link.href = getExtensionUrl() + '/app/fontawesome-fallback.css';
+    document.head.appendChild(link);
+}
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', ensureFaFallback);
+else ensureFaFallback();
+
+
 // Helper to get the correct path for this extension
 function getExtensionUrl() {
     // Try to find the script tag that loaded this extension to get the base path
