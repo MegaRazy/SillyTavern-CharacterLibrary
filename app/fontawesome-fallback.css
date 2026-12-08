@@ -420,3 +420,23 @@ i[class*='fa-']::before{
 .fa-times-circle-o{--cl-fa-icon:url('icons/sprite.svg#circle-xmark')}
 .fa-user-o{--cl-fa-icon:url('icons/sprite.svg#user')}
 .fa-warning{--cl-fa-icon:url('icons/sprite.svg#triangle-exclamation')}
+
+/* extra aliases FA5/usage not in upstream map (best-available catline icon) */
+.fa-arrow-up-z-a{--cl-fa-icon:url('icons/sprite.svg#arrow-up')}
+.fa-arrows-left-right{--cl-fa-icon:url('icons/sprite.svg#arrows-left-right-to-line')}
+.fa-calendar-plus{--cl-fa-icon:url('icons/sprite.svg#calendar-days')}
+.fa-chart-bar{--cl-fa-icon:url('icons/sprite.svg#chart-simple')}
+.fa-cloud-arrow-up{--cl-fa-icon:url('icons/sprite.svg#cloud-arrow-down')}
+.fa-cloud-upload{--cl-fa-icon:url('icons/sprite.svg#cloud-arrow-down')}
+.fa-external-link-alt{--cl-fa-icon:url('icons/sprite.svg#arrow-up-right-from-square')}
+.fa-file-image{--cl-fa-icon:url('icons/sprite.svg#image')}
+.fa-magnifying-glass-minus{--cl-fa-icon:url('icons/sprite.svg#magnifying-glass')}
+.fa-magnifying-glass-plus{--cl-fa-icon:url('icons/sprite.svg#magnifying-glass')}
+.fa-mask{--cl-fa-icon:url('icons/sprite.svg#masks-theater')}
+.fa-microscope{--cl-fa-icon:url('icons/sprite.svg#flask')}
+.fa-right-to-bracket{--cl-fa-icon:url('icons/sprite.svg#arrow-right-to-bracket')}
+.fa-ruler{--cl-fa-icon:url('icons/sprite.svg#ruler-combined')}
+.fa-sign-in-alt{--cl-fa-icon:url('icons/sprite.svg#arrow-right-to-bracket')}
+.fa-truck-moving{--cl-fa-icon:url('icons/sprite.svg#truck-arrow-right')}
+.fa-unlink{--cl-fa-icon:url('icons/sprite.svg#link-slash')}
+.fa-user-lock{--cl-fa-icon:url('icons/sprite.svg#user-shield')}
