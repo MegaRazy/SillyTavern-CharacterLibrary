@@ -442,3 +442,7 @@ i[class*='fa-']::before{
 .fa-truck-moving{--cl-fa-icon:url('icons/sprite.svg#truck-arrow-right')}
 .fa-unlink{--cl-fa-icon:url('icons/sprite.svg#link-slash')}
 .fa-user-lock{--cl-fa-icon:url('icons/sprite.svg#user-shield')}
+.fa-tag{--cl-fa-icon:url('icons/sprite.svg#tags')}
+.fa-sort{--cl-fa-icon:url('icons/sprite.svg#arrow-down-a-z')}
+.fa-signature{--cl-fa-icon:url('icons/sprite.svg#pen-nib')}
+.fa-arrow-down-short-wide{--cl-fa-icon:url('icons/sprite.svg#arrow-down-wide-short')}
